@@ -23,8 +23,8 @@ The highest verified prop firm discounts currently include 80% OFF with code PFD
 | 3 | E8 Markets | PFDC | 50% | No expiry | [E8 Markets Deals](Forex/CFD + Futures + Crypto) |
 | 4 | TX3 Funding | PFD1 | 50% | No expiry | [TX3 Funding Deals](Forex/CFD + Futures) |
 | 5 | AquaFunded | PFD | 35% | No expiry | [AquaFunded Deals](Forex/CFD + Futures) |
-| 6 | Blue Guardian | PFD | 35% | No expiry | [Blue Guardian Deals](Forex/CFD) |
-| 7 | SabioTrade | PFD | 30% | No expiry | [SabioTrade Deals](Forex/CFD) |
+| 6 | SabioTrade | PFD | 30% | No expiry | [SabioTrade Deals](Forex/CFD) |
+| 7 | Blue Guardian | PFD | 25% | No expiry | [Blue Guardian Deals](Forex/CFD) |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | [Funded Trading Plus Deals](Forex/CFD) |
 | 9 | FundedNext | PFDC | 20% | No expiry | [FundedNext Deals](Forex/CFD) |
 | 10 | Instant Funding | PFD | 20% | No expiry | [Instant Funding Deals](Forex/CFD) |

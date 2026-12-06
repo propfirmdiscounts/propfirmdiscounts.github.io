@@ -12,17 +12,17 @@
 ## Top Verified Prop Firm Discount Codes
 
 <!-- pfd-top-code (auto-updated each sync) -->
-The highest verified prop firm discounts currently include 80% OFF with code PFD at Phidias Propfirm, 65% OFF with code PFD at Funded Hero, 53% OFF with code PFDC at E8 Markets, 35% OFF with code PFD at AquaFunded, and 30% OFF with code PFD at SabioTrade. Explore the top 10 tracked discount codes, ranked by available discount percentage.
+The highest verified prop firm discounts currently include 80% OFF with code PFD at Phidias Propfirm, 53% OFF with code PFDC at E8 Markets, 50% OFF with code PFD at Atlas Funded and PFDDEAL at QT Funded, and 35% OFF with code PFD at AquaFunded. Explore the top 10 tracked discount codes, ranked by available discount percentage.
 
 <!-- pfd-exclusive-table (auto-updated each sync) -->
 
 | # | Prop Firm | Exclusive Code | Discount | Code Validity | Firm Page |
 |---|---|---|---|---|---|
 | 1 | Phidias Propfirm | PFD | 80% | No expiry | [Phidias Propfirm Deals](Futures) |
-| 2 | Funded Hero | PFD | 65% | No expiry | [Funded Hero Deals](Forex/CFD) |
-| 3 | E8 Markets | PFDC | 53% | No expiry | [E8 Markets Deals](Forex/CFD + Futures + Crypto) |
-| 4 | AquaFunded | PFD | 35% | No expiry | [AquaFunded Deals](Forex/CFD + Futures) |
-| 5 | SabioTrade | PFD | 30% | No expiry | [SabioTrade Deals](Forex/CFD) |
+| 2 | E8 Markets | PFDC | 53% | No expiry | [E8 Markets Deals](Forex/CFD + Futures + Crypto) |
+| 3 | Atlas Funded | PFD | 50% | No expiry | [Atlas Funded Deals](Forex/CFD) |
+| 4 | QT Funded | PFDDEAL | 50% | No expiry | [QT Funded Deals](Forex/CFD) |
+| 5 | AquaFunded | PFD | 35% | No expiry | [AquaFunded Deals](Forex/CFD + Futures) |
 | 6 | Finotive Funding | PFDC | 25% | No expiry | [Finotive Funding Deals](Forex/CFD) |
 | 7 | TX3 Funding | PFD1 | 25% | No expiry | [TX3 Funding Deals](Forex/CFD + Futures) |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | [Funded Trading Plus Deals](Forex/CFD) |

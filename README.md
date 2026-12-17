@@ -23,7 +23,7 @@ The highest verified prop firm discounts currently include 80% OFF with code PFD
 | 3 | Atlas Funded | PFD | 50% | No expiry | [Atlas Funded Deals](Forex/CFD, Futures) |
 | 4 | E8 Markets | PFDC | 50% | No expiry | [E8 Markets Deals](Forex/CFD, Perps, Futures) |
 | 5 | QT Funded | PFDDEAL | 50% | No expiry | [QT Funded Deals](Forex/CFD, Perps) |
-| 6 | AquaFunded | PFD | 30% | No expiry | [AquaFunded Deals](Forex/CFD) |
+| 6 | AquaFunded | PFD | 35% | No expiry | [AquaFunded Deals](Forex/CFD) |
 | 7 | TX3 Funding | PFD1 | 25% | No expiry | [TX3 Funding Deals](Forex/CFD, Futures) |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | [Funded Trading Plus Deals](Forex/CFD) |
 | 9 | FundedNext | PFDC | 20% | No expiry | [FundedNext Deals](Forex/CFD, Futures) |

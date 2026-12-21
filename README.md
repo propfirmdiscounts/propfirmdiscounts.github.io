@@ -27,7 +27,7 @@ The highest verified prop firm discounts currently include 80% OFF with code PFD
 | 7 | TX3 Funding | PFD1 | 25% | No expiry | [TX3 Funding Deals](Forex/CFD, Futures) |
 | 8 | Funded Trading Plus | PFD | 20% | No expiry | [Funded Trading Plus Deals](Forex/CFD) |
 | 9 | Instant Funding | PFD | 20% | No expiry | [Instant Funding Deals](Forex/CFD) |
-| 10 | FundedNext | PFDC | 7% | No expiry | [FundedNext Deals](Forex/CFD, Futures) |
+| 10 | FundedNext | PFDC | 15% | No expiry | [FundedNext Deals](Forex/CFD, Futures) |
 
 
 <!-- /pfd-exclusive-table -->

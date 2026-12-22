@@ -32,7 +32,7 @@ jobs:
             -o home.md || exit 0
 
           python3 - <<'PY'
-          import os, re
+          import os, re, urllib.request
 
           try:
               home = open('home.md', encoding='utf-8').read()
@@ -44,25 +44,37 @@ jobs:
           if start is None:
               raise SystemExit(0)
 
-          # Parse table rows
+          # Parse header & table rows dynamically (supports 6-col or 7-col with Market type)
+          headers = []
           rows = []
           for l in lines[start + 1:]:
               if l.startswith('|') and not l.startswith('|---'):
                   parts = [p.strip() for p in l.split('|')]
-                  if len(parts) >= 6 and parts[1] and parts[1] != '#':
-                      rows.append(parts)
+                  if len(parts) >= 6 and parts[1]:
+                      if parts[1] == '#':
+                          headers = [p.lower() for p in parts]
+                      else:
+                          rows.append(parts)
               elif rows:
                   break
 
           if len(rows) < 3:
               raise SystemExit(0)
 
+          idx_num = next((i for i, h in enumerate(headers) if h == '#'), 1)
+          idx_firm = next((i for i, h in enumerate(headers) if 'firm' in h and 'page' not in h), 2)
+          idx_code = next((i for i, h in enumerate(headers) if 'code' in h), 3)
+          idx_disc = next((i for i, h in enumerate(headers) if 'discount' in h), 4)
+          idx_page = next((i for i, h in enumerate(headers) if 'page' in h), len(headers) - 2 if len(headers) >= 7 else 6)
+
           # Extract top firms
           firms = []
           for parts in rows:
-              firm = parts[2]
-              code = parts[3]
-              discount = parts[4]
+              if max(idx_firm, idx_code, idx_disc) >= len(parts):
+                  continue
+              firm = parts[idx_firm]
+              code = parts[idx_code]
+              discount = parts[idx_disc]
               m = re.search(r'(\d+(?:\.\d+)?)\s*%', discount)
               if m:
                   firms.append((float(m.group(1)), code, firm))
@@ -112,18 +124,31 @@ jobs:
                   pass
 
           # Update the single top 10 table
+          SLUG_ALIASES = {'e8-markets': 'e8-funding'}
           top10 = rows[:10]
           header = '| # | Prop Firm | Exclusive Code | Discount | Code Validity | Firm Page |\n|---|---|---|---|---|---|\n'
           body = []
           for r in top10:
-              num = r[1]
-              firm = r[2]
-              code = r[3]
-              disc = r[4]
+              num = r[idx_num] if idx_num < len(r) else ''
+              firm = r[idx_firm] if idx_firm < len(r) else ''
+              code = r[idx_code] if idx_code < len(r) else ''
+              disc = r[idx_disc] if idx_disc < len(r) else ''
               ends = 'No expiry'
-              link = r[6]
-              m_slug = re.search(r'/prop-firm/([^/]+)/?', link)
-              gh_link = f"https://propfirmdiscounts.github.io/{m_slug.group(1)}-deals/" if m_slug else link
+              link = r[idx_page] if idx_page < len(r) else ''
+              if '/prop-firm/' not in link:
+                  link = next((cell for cell in r if '/prop-firm/' in cell), link)
+              m_slug = re.search(r'/prop-firm/([^/\s)|]+)/?', link)
+              if m_slug:
+                  repo_slug = SLUG_ALIASES.get(m_slug.group(1), m_slug.group(1))
+                  candidate = f"https://propfirmdiscounts.github.io/{repo_slug}-deals/"
+                  try:
+                      req = urllib.request.Request(candidate, method='HEAD', headers={'User-Agent': 'Mozilla/5.0'})
+                      with urllib.request.urlopen(req, timeout=5) as resp:
+                          gh_link = candidate if resp.status < 400 else link
+                  except Exception:
+                      gh_link = link
+              else:
+                  gh_link = link
               body.append(f'| {num} | {firm} | {code} | {disc} | {ends} | [{firm} Deals]({gh_link}) |')
           table_block = '\n' + header + '\n'.join(body) + '\n\n'
 

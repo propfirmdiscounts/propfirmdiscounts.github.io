@@ -18,16 +18,16 @@ The highest verified prop firm discounts currently include 80% OFF with code PFD
 
 | # | Prop Firm | Exclusive Code | Discount | Code Validity | Firm Page |
 |---|---|---|---|---|---|
-| 1 | Phidias Propfirm | PFD | 80% | No expiry | [Phidias Propfirm Deals](Futures) |
-| 2 | Finotive Funding | PFDC | 65% | No expiry | [Finotive Funding Deals](Forex/CFD) |
-| 3 | E8 Markets | PFDC | 53% | No expiry | [E8 Markets Deals](Forex/CFD, Perps, Futures) |
-| 4 | Atlas Funded | PFD | 50% | No expiry | [Atlas Funded Deals](Forex/CFD, Futures) |
-| 5 | QT Funded | PFDDEAL | 50% | No expiry | [QT Funded Deals](Forex/CFD, Perps) |
-| 6 | AquaFunded | PFD | 35% | No expiry | [AquaFunded Deals](Forex/CFD, Perps) |
-| 7 | TX3 Funding | PFD1 | 25% | No expiry | [TX3 Funding Deals](Forex/CFD, Futures) |
-| 8 | Funded Trading Plus | PFD | 20% | No expiry | [Funded Trading Plus Deals](Forex/CFD) |
-| 9 | Instant Funding | PFD | 20% | No expiry | [Instant Funding Deals](Forex/CFD) |
-| 10 | FundedNext | PFDC | 15% | No expiry | [FundedNext Deals](Forex/CFD, Futures) |
+| 1 | Phidias Propfirm | PFD | 80% | No expiry | [Phidias Propfirm Deals](https://propfirmdiscounts.github.io/phidias-propfirm-deals/) |
+| 2 | Finotive Funding | PFDC | 65% | No expiry | [Finotive Funding Deals](https://propfirmdiscounts.github.io/finotive-funding-deals/) |
+| 3 | E8 Markets | PFDC | 53% | No expiry | [E8 Markets Deals](https://propfirmdiscounts.github.io/e8-funding-deals/) |
+| 4 | Atlas Funded | PFD | 50% | No expiry | [Atlas Funded Deals](https://propfirmdiscounts.github.io/atlas-funded-deals/) |
+| 5 | QT Funded | PFDDEAL | 50% | No expiry | [QT Funded Deals](https://propfirmdiscounts.github.io/qt-funded-deals/) |
+| 6 | AquaFunded | PFD | 35% | No expiry | [AquaFunded Deals](https://propfirmdiscounts.github.io/aquafunded-deals/) |
+| 7 | TX3 Funding | PFD1 | 25% | No expiry | [TX3 Funding Deals](https://propfirmdiscounts.github.io/tx3-funding-deals/) |
+| 8 | Funded Trading Plus | PFD | 20% | No expiry | [Funded Trading Plus Deals](https://propfirmdiscounts.github.io/funded-trading-plus-deals/) |
+| 9 | Instant Funding | PFD | 20% | No expiry | [Instant Funding Deals](https://propfirmdiscounts.github.io/instant-funding-deals/) |
+| 10 | FundedNext | PFDC | 15% | No expiry | [FundedNext Deals](https://propfirmdiscounts.github.io/fundednext-deals/) |
 
 
 <!-- /pfd-exclusive-table -->
